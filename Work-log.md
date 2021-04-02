@@ -12,6 +12,7 @@
 
 </div>
 </details>
+<br>
 
 <details>
 <summary>오민교</summary>
@@ -25,6 +26,7 @@
 
 </div>
 </details>
+<br>
 
 <details>
 <summary>문정환</summary>
@@ -38,6 +40,7 @@
 
 </div>
 </details>
+<br>
 
 <details>
 <summary>김서경</summary>
