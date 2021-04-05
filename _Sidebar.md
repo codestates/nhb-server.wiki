@@ -2,7 +2,7 @@
 
 - 😈 &nbsp; Team BBBA!
   * [Work log](https://github.com/codestates/nhb-server/wiki/Work-log)
-  * [Team Rules](https://github.com/codestates/nhb-server/wiki/Team-Rules)
+  * [Team Rules](https://github.com/codestates/nhb-server/wiki/%F0%9F%93%93)
 
 - 🛠️ &nbsp; Project Details
   * [Requirements](https://github.com/codestates/nhb-server/wiki/Requirements)
