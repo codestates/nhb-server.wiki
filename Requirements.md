@@ -1,6 +1,6 @@
 # 프로젝트 요구사항
 
-# Bare minimun requirements<br>
+# *Bare minimun requirements*<br>
 
 ### 1. 관리자 페이지
 
@@ -61,7 +61,7 @@
 3. 비밀번호 수정
 4. 회원 탈퇴
 
-# Advanced <br>
+# *Advanced* <br>
 
 ### 1. 관리자 페이지
 
@@ -106,7 +106,7 @@
 1. 구글 연동
 2. 카카오 연동
 
-# Nightmare <br>
+# *Nightmare* <br>
 
 ### 1. 관리자 페이지
 
