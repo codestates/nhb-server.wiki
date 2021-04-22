@@ -22,7 +22,6 @@
    4. Crypto를 이용한 정보 해싱
    5. 구글 OAuth를 이용한 소셜 로그인 구현
    6. AWS EC2/ ELB/ Route 53 을 이용한 https 서버 배포
-      * 000
 
 </div>
 </details>
