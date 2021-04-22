@@ -2,9 +2,9 @@
 [Check out Our Document Page!](https://app.gitbook.com/@tkdfo93/s/nhb/)
 
 ## /main
-<img width="855" alt="스크린샷 2021-04-22 오후 6 50 57" src="https://user-images.githubusercontent.com/74767120/115695777-0d1b0680-a39d-11eb-932b-2e3c37c885e2.png">
-<img width="804" alt="스크린샷 2021-04-22 오후 6 51 08" src="https://user-images.githubusercontent.com/74767120/115695796-0f7d6080-a39d-11eb-8f0d-889876fe79fe.png">
-<img width="799" alt="스크린샷 2021-04-22 오후 6 51 14" src="https://user-images.githubusercontent.com/74767120/115695807-10ae8d80-a39d-11eb-8c3f-aaa4d916cfd0.png">
+<img width="800" alt="스크린샷 2021-04-22 오후 6 50 57" src="https://user-images.githubusercontent.com/74767120/115695777-0d1b0680-a39d-11eb-932b-2e3c37c885e2.png">
+<img width="800" alt="스크린샷 2021-04-22 오후 6 51 08" src="https://user-images.githubusercontent.com/74767120/115695796-0f7d6080-a39d-11eb-8f0d-889876fe79fe.png">
+<img width="800" alt="스크린샷 2021-04-22 오후 6 51 14" src="https://user-images.githubusercontent.com/74767120/115695807-10ae8d80-a39d-11eb-8c3f-aaa4d916cfd0.png">
 
 ## /user
 
