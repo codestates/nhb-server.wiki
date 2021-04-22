@@ -24,10 +24,10 @@
 <img width="796" alt="스크린샷 2021-04-22 오후 6 53 39" src="https://user-images.githubusercontent.com/74767120/115695839-160bd800-a39d-11eb-9c4e-9213f00b1bd4.png">
 <img width="789" alt="스크린샷 2021-04-22 오후 6 53 55" src="https://user-images.githubusercontent.com/74767120/115695840-16a46e80-a39d-11eb-852a-255ea8747dbd.png">
 <img width="806" alt="스크린샷 2021-04-22 오후 6 54 02" src="https://user-images.githubusercontent.com/74767120/115695842-16a46e80-a39d-11eb-82dc-9c062a051094.png">
-<img width="841" alt="스크린샷 2021-04-22 오후 6 54 11" src="https://user-images.githubusercontent.com/74767120/115695843-173d0500-a39d-11eb-81e7-25b1db0a2dd4.png">
-<img width="788" alt="스크린샷 2021-04-22 오후 6 54 18" src="https://user-images.githubusercontent.com/74767120/115695848-173d0500-a39d-11eb-9518-a40ebe153156.png">
 
 ## /admin
 
+<img width="841" alt="스크린샷 2021-04-22 오후 6 54 11" src="https://user-images.githubusercontent.com/74767120/115695843-173d0500-a39d-11eb-81e7-25b1db0a2dd4.png">
+<img width="788" alt="스크린샷 2021-04-22 오후 6 54 18" src="https://user-images.githubusercontent.com/74767120/115695848-173d0500-a39d-11eb-9518-a40ebe153156.png">
 <img width="807" alt="스크린샷 2021-04-22 오후 6 54 29" src="https://user-images.githubusercontent.com/74767120/115695854-17d59b80-a39d-11eb-8333-5e0e072ad93a.png">
 <img width="794" alt="스크린샷 2021-04-22 오후 6 54 42" src="https://user-images.githubusercontent.com/74767120/115695856-186e3200-a39d-11eb-8287-c8668e3e0547.png">
