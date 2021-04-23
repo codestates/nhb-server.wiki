@@ -26,8 +26,22 @@
 - Position: <img src="https://img.shields.io/badge/-Front--End-red"/>
 - Skills: <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/><img src="https://img.shields.io/badge/CSS-239120?&style=for-the-badge&logo=css3&logoColor=white"/><img src="https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white"/>
 - Contributions
-   1. 000
-      * 000
+   1. Typescript 환경에서 React 를 이용한 프론트엔드 마이페이지 구현
+      * React Hooks
+      * Functional Component
+      * react-redux
+
+   2. Typescript 환경에서 Redux 를 통한 앱 상태 관리 구축
+      * redux-thunk 사용하여 액션함수와 액션타입, reducer 작성 
+      * axios 사용하여 api 요청 함수들 작성
+      * api test page 작성 (서버와 통신연결 확인 및 테스트)
+      * redux-persist 라이브러리를 통한 앱 내 상태 유지 
+
+   3. Mypage 반응형 디자인 구현
+      * scss
+
+   4. 프론트엔드 와이어프레임 작성 
+      * 미로
 
 </div>
 </details>
