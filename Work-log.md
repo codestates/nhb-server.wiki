@@ -38,10 +38,8 @@
       * redux-persist 라이브러리를 통한 앱 내 상태 유지 
 
    3. Mypage 반응형 디자인 구현
-      * scss
 
    4. 프론트엔드 와이어프레임 작성 
-      * 미로
 
 </div>
 </details>
