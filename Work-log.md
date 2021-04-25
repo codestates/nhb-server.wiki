@@ -5,15 +5,40 @@
 <div markdown="1">
 
 - Position: <img src="https://img.shields.io/badge/-Full--Stack-9cf"/>
-- Skills: <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/><img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white"/><img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge"/><img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white"/><img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white"/><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/><img src="https://img.shields.io/badge/CSS-239120?&style=for-the-badge&logo=css3&logoColor=white"/><img src="https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white"/>
+- Skills: 
+   1. Front-End: <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/><img src="https://img.shields.io/badge/CSS-239120?&style=for-the-badge&logo=css3&logoColor=white"/><img src="https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white"/>   
+   2. Back-End: <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/><img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white"/><img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge"/><img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white"/><img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
 - Contributions
+   - Front-End
+   1. 관리자 페이지 구현
+      * useRef를 이용해 특정 DOM을 관리
+      * 관리자 편의성을 위한 토픽 수정/ 뱃지 삭제를 버튼 형식으로 구현
+      * 반응형 디자인 구현
+   2. 각종 버그 해결
+      * 비동기 방식에 따른 버그 해결
+      * 브라우저에서 토큰이 저장 안되는 현상 해결
+   3. 뱃지 도트 찍기
+      * 도트를 이용해 움직이는 뱃지 생성
+   - Back-End
    1. Typescript와 Sequelize를 이용한 db 생성 및 CRUD 구현
-   2. Nodemailer를 이용한 이메일 인증 구현
+      * Typsecript의 interface를 이용한 sequelize Model의 형식 정의
+      * sync 메소드를 통한 Migration
+      * Model을 이용한 CRUD
+   2. Nodemailer, ejs를 이용한 이메일 인증 구현
+      * ejs를 이용한 인증 이메일 폼 작성
+      * 인증 코드를 생성하여 URL 파라미터로 설정하여 회원가입/ 로그인 이메일을 전송
+      * 클라이언트 측에서 전달하는 인증 코드를 확인 한 후 회원가입/ 로그인 완료 
    3. JWT를 이용한 토큰 인증 방식 구현
+      * 이메일 인증이 완료되는 즉시 토큰을 생성하여 발급
    4. Crypto를 이용한 정보 해싱
+      * 소셜 로그인으로 오는 정보들을 해싱하여 데이터베이스에 저장
+      * 각 유저마다 다른 랜덤 salt를 같이 저장하여 요청시 decode 하여 비교
    5. 구글 OAuth를 이용한 소셜 로그인 구현
-   6. AWS EC2/ ELB/ Route 53 을 이용한 https 서버 배포
-   7. 관리자 페이지 구현
+      * 클라이언트로 부터 전달된 구글 액세스 토큰을 Axios를 이용해 정보 요청
+      * 응답 받은 정보를 이용해 유저 인증 후 JWT 토큰 발급
+   6. DBeaver를 이용한 seed 관리
+      * 데이터 내보내기 기능을 이용한 데이터 이주
+   7. AWS EC2/ ELB/ Route 53 을 이용한 https 서버 배포
 
 </div>
 </details>
