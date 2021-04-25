@@ -74,8 +74,23 @@
 - Position: <img src="https://img.shields.io/badge/-Front--End-red"/>
 - Skills: <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/><img src="https://img.shields.io/badge/CSS-239120?&style=for-the-badge&logo=css3&logoColor=white"/><img src="https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white"/>
 - Contributions
-   1. 000
-      * 000
+   1. Typescript 환경에서 프론트엔드 메인페이지 구현
+
+   2. 피드 형태의 게시판 구현
+      * Infinite Scroll을 이용한 페이징 구현
+
+   3. 모달을 활용한 게시글 상세보기 구현
+
+   4. 게시글 CRUD 기능 구현
+      * 오늘의 주제어 글자 수에 맞는 동적인 input 생성과 값 관리
+
+   5. 댓글 CRUD 기능 구현
+
+   6. 반응형 디자인 구현
+      * 메인페이지
+      * 게시글 상세페이지(모달)
+
+   7. 프론트엔드 워크플로우 작성 
 
 </div>
 </details>
