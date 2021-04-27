@@ -12,3 +12,5 @@
 
  - "바쁜 일상에 가벼운 웃음을 주는 고마운 앱" - 평내동 오민교
  - "자세히 보아야 이쁘다. 오래 보아야 사랑스럽다. 이 앱도 그렇다." - 밀양시 나태주님
+
+[각종 기능 gif로 보기](https://github.com/codestates/nhb-server/wiki/UI-Design)
