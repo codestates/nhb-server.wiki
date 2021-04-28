@@ -7,6 +7,7 @@
 <br><br>
 2.댓글 기능
 <br>
+<img width=640px src="https://user-images.githubusercontent.com/66950387/116359546-e005a280-a839-11eb-94eb-fa26476718ec.gif"/>
 <br>
 <br><br>
 3.좋아요 기능
