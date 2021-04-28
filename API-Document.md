@@ -1,5 +1,6 @@
 # API Document
 [Check out Our Document Page!](https://app.gitbook.com/@tkdfo93/s/nhb/)
+<br>
 (Server 도메인이 바뀌었습니다 https://server.nhbomb.tk -> https://server.sangraecho.com)
 
 ## /main
