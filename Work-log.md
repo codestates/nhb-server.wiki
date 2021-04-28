@@ -20,7 +20,7 @@
    3. 뱃지 도트 찍기
       * 도트를 이용해 움직이는 뱃지 생성
    - Back-End
-   1. Typescript와 Sequelize를 이용한 db 생성 및 CRUD 구현
+   1. Typescript와 Sequelize를 이용한 db 구축 및 CRUD 구현
       * Typsecript의 interface를 이용한 sequelize Model의 형식 정의
       * sync 메소드를 통한 Migration
       * Model을 이용한 CRUD
