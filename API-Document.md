@@ -1,5 +1,6 @@
 # API Document
 [Check out Our Document Page!](https://app.gitbook.com/@tkdfo93/s/nhb/)
+(Server 도메인이 바뀌었습니다 https://server.nhbomb.tk -> https://server.sangraecho.com)
 
 ## /main
 <img width="800" alt="스크린샷 2021-04-22 오후 6 50 57" src="https://user-images.githubusercontent.com/74767120/115695777-0d1b0680-a39d-11eb-932b-2e3c37c885e2.png">
