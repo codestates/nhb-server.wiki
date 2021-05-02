@@ -82,7 +82,32 @@
 <br>
 
 ### lint & prettier
+Lint 
+```    
+"eslint:recommended",
+"plugin:@typescript-eslint/eslint-recommended",
+"plugin:@typescript-eslint/recommended",
+"plugin:@typescript-eslint/recommended-requiring-type-checking",
+"plugin:prettier/recommended",
+"prettier"
+```
 <br>
+prettier 
+
+```
+  "printWidth": 80,		
+  "tabWidth": 2,			
+  "useTabs": false,		
+  "semi": true,				
+  "singleQuote": true,	
+  "quoteProps": "consistent",	
+  "trailingComma": "es5",		
+  "bracketSpacing": true,	
+  "arrowParens": "always",		
+  "endOfLine": "lf"		
+```
+<br>
+
 
 ## Node Version
 ### V 14.16.0
