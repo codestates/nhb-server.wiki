@@ -78,17 +78,26 @@
 - Skills: <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/><img src="https://img.shields.io/badge/CSS-239120?&style=for-the-badge&logo=css3&logoColor=white"/><img src="https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white"/><img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
 
 - Contributions
-   1. Miro를 사용해 서비스 및 디자인 기획
+   1. Miro를 사용해 서비스 및 디자인 기획, 와이어프레임 제작
 
-   2. Typescript, React, Hooks, Redux, redux-thunk, SCSS  
-      * Functional Component
-      * Homepage 제작
+   2. ESlint, Prettier
+      * 프론트엔드 공통 개발환경 구성
+
+   3. Typescript, React, Hooks, Redux, redux-thunk, SCSS  
+      * Functional Component 이용
       * react-sliding-side-panel을 사용한 Sidebar 구현
       * Login 기능 구현
 
-   3. Google OAuth를 사용한 간편로그인 기능 추가
+      * Homepage 제작
+        - Homebutton 구현
+        - Login 상태에 맞는 Content 제공
+        - Footer 구현      
+        - 인기 작가 랭킹 구현
+        
+   5. Google OAuth를 사용한 간편로그인 기능 추가
 
-   4. AWS(S3, CloudFront, ACM, Route53)을 통한 배포 및 관리
+   6. AWS를 사용한 지속적인 배포 테스트 및 관리
+      * S3, CloudFront, ACM. Route53, IAM 이용
 
 </div>
 </details>
